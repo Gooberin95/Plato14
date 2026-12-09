@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="8" fill="#1F3D2B"/>
+  <rect x="5" y="5.5" width="11" height="3" rx="1.5" fill="#D9A441"/>
+  <text x="16" y="23" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="700" fill="#E8DCC4">CW</text>
+</svg>
